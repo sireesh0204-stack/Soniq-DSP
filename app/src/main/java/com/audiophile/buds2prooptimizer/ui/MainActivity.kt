@@ -47,8 +47,6 @@ import com.audiophile.buds2prooptimizer.dsp.AudioDspService
 import com.audiophile.buds2prooptimizer.dsp.Buds2ProAudioProfile
 import com.audiophile.buds2prooptimizer.feedback.AetherHapticFeedback
 import com.audiophile.buds2prooptimizer.feedback.AetherSoundEngine
-import com.audiophile.buds2prooptimizer.tiles.AetherDspTileService
-import com.audiophile.buds2prooptimizer.tiles.AetherProfileTileService
 import com.audiophile.buds2prooptimizer.util.HyperOSHelper
 
 class MainActivity : AppCompatActivity(), SharedPreferences.OnSharedPreferenceChangeListener {
@@ -704,7 +702,6 @@ class MainActivity : AppCompatActivity(), SharedPreferences.OnSharedPreferenceCh
             putExtra("STATE", false)
         }
         startService(dspIntent)
-        AetherDspTileService.requestTileUpdate(this)
     }
 
     private fun loadState() {
@@ -755,7 +752,6 @@ class MainActivity : AppCompatActivity(), SharedPreferences.OnSharedPreferenceCh
             startService(intent)
         }
 
-        AetherDspTileService.requestTileUpdate(this)
         updateUi()
     }
 
@@ -795,9 +791,6 @@ class MainActivity : AppCompatActivity(), SharedPreferences.OnSharedPreferenceCh
             }
         }
 
-        runCatching {
-            AetherProfileTileService.requestTileUpdate(this)
-        }
         updateUi()
     }
 
