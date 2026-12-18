@@ -1,5 +1,7 @@
 # Operating Architecture: Antigravity & Argon 4
 
+> **Recommended model:** Single `Gemini 4 Neon (High)` (interactive DSP/reflection + ADB loop; escalate to `Carbon (High)` if reflection loops). Keep one model per chat; nudge user at session start if mismatched.
+
 ## 1. Role Division & Responsibilities
 - **Antigravity (This Agent)**:
   - Single agent for ALL code, logic, bug fixes, refactoring, lifecycle, audio DSP, system reflection, Gradle, ADB, and device testing.
