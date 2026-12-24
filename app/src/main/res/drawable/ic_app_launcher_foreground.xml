@@ -1,22 +1,82 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Soft ambient depth shadow beneath the compact symbol -->
+    <!-- Soft warm spotlight halo -->
+    <path android:pathData="M54,54m-25,0a25,25 0,1 1,50 0a25,25 0,1 1,-50 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54"
+                android:centerY="50"
+                android:gradientRadius="25">
+                <item android:offset="0.0" android:color="#22FFF6E8" />
+                <item android:offset="0.7" android:color="#0EFFF6E8" />
+                <item android:offset="1.0" android:color="#00FFF6E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dual-layer cast drop shadows -->
     <path
-        android:pathData="M42,46 L42,64 M54,39 L54,71 M66,50 L66,60"
-        android:strokeWidth="5.6"
-        android:strokeColor="#18000000"
+        android:pathData="M43.8,47.0 L43.8,65.0 M55.8,40.0 L55.8,72.0 M67.8,51.0 L67.8,61.0"
+        android:strokeWidth="7.2"
+        android:strokeColor="#1C000000"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M42.9,45.6 L42.9,63.6 M54.9,38.6 L54.9,70.6 M66.9,49.6 L66.9,59.6"
+        android:strokeWidth="6.0"
+        android:strokeColor="#42000000"
         android:strokeLineCap="round" />
 
-    <!-- Vibrant sky-blue compact 3-bar harmonic equalizer balance -->
+    <!-- Flanking bars in brushed stone-taupe -->
     <path
-        android:pathData="M42,44 L42,62 M54,37 L54,69 M66,48 L66,58"
+        android:pathData="M42,44 L42,62 M66,48 L66,58"
         android:strokeWidth="5.6"
-        android:strokeColor="#38B6FF"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="39"
+                android:startY="42"
+                android:endX="69"
+                android:endY="64">
+                <item android:offset="0.0" android:color="#FFB4AEA4" />
+                <item android:offset="1.0" android:color="#FF7A7368" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M40.9,44.8 L40.9,52.5 M64.9,48.6 L64.9,53.2"
+        android:strokeWidth="1.05"
+        android:strokeColor="#59FFFFFF"
         android:strokeLineCap="round" />
 
+    <!-- Tall center hero bar in warm ceramic ivory + crisp specular sheen -->
+    <path
+        android:pathData="M54,37 L54,69"
+        android:strokeWidth="6.0"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="51"
+                android:startY="35"
+                android:endX="57"
+                android:endY="71">
+                <item android:offset="0.0" android:color="#FFFFFBF2" />
+                <item android:offset="0.52" android:color="#FFE0D9CD" />
+                <item android:offset="1.0" android:color="#FFAEA699" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M52.8,38.4 L52.8,52.0"
+        android:strokeWidth="1.15"
+        android:strokeColor="#CCFFFFFF"
+        android:strokeLineCap="round" />
 </vector>
